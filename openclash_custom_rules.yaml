@@ -1,4 +1,7 @@
 rules:
+# 皇室战争：仅匹配专属域名；配置须包含同名 DMIT Reality 节点。
+- DOMAIN-SUFFIX,clashroyaleapp.com,🇺🇸 美国 DMIT | Reality
+- DOMAIN-SUFFIX,clashroyale.com,🇺🇸 美国 DMIT | Reality
 # 微信图片直连：必须在广告拦截规则之前生效
 - DOMAIN,wxsnsdy.wxs.qq.com,DIRECT
 - DOMAIN,wxsnsdythumb.wxs.qq.com,DIRECT
